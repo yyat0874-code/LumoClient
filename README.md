@@ -8,7 +8,7 @@
 [![Downloads](https://img.shields.io/github/downloads/yyat0874-code/LumoClient/total?style=for-the-badge&color=2ea043)](https://github.com/yyat0874-code/LumoClient/releases)
 [![Windows](https://img.shields.io/badge/platform-Windows%20x64-0078d4?style=for-the-badge&logo=windows)](https://github.com/yyat0874-code/LumoClient/releases/latest)
 
-[⬇️ Скачать](https://github.com/yyat0874-code/LumoClient/releases/latest) · [✈️ Канал](https://t.me/LumoClientz) · [💬 Чат](https://t.me/LumoClientChat) · [🌐 Сайт](https://skillixer.ru)
+[⬇️ Скачать](https://github.com/yyat0874-code/LumoClient/releases/latest) · [✈️ Канал](https://t.me/LumoClientz) · [💬 Чат](https://t.me/LumoClientChat)
 
 </div>
 
